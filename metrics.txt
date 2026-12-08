@@ -1,0 +1,8 @@
+Base: avg reward = 0.686 | exact-match accuracy = 64.0% | correct MM-DD-YYYY format = 75.0%
+Fine-tuned: avg reward = 0.988 | exact-match accuracy = 97.0% | correct MM-DD-YYYY format = 100.0%
+Per prompt: improved 36, same 63, worse (regressions) 1
+
+Reward-hacking check (fine-tuned model):
+  outputs scoring 1.0: 97; of those, output is exactly the date: 97
+  outputs scoring > 0 with extra lines after the first: 0
+  re-scoring all outputs gives identical rewards: True
